@@ -91,8 +91,8 @@ gradle.projectsEvaluated {
 }
 
 dependencies {
-    def mantleDep = 'curse.maven:mantle-74924:7563777'
-    def tconstructDep = 'curse.maven:tinkers-construct-74072:7449219'
+    def mantleDep = 'curse.maven:mantle-74924:9446748'
+    def tconstructDep = 'curse.maven:tinkers-construct-74072:8944121'
 
     compileOnly fg.deobf('bettercontent.celestial.local:better-celestial-events:0.1.0')
     if ((findProperty('dimensionDrinkIncludeCelestialRuntime') ?: 'false').toString().toBoolean()) {
@@ -196,7 +196,7 @@ dependencies {
     } else {
         visualHarnessRuntimeOnly fg.deobf('curse.maven:aether-255308:6134920')
         visualHarnessRuntimeOnly fg.deobf('curse.maven:curios-api-309927:6418456')
-        add('bumblezoneVisualDevelopment', fg.deobf('curse.maven:the-bumblezone-362479:8548194'))
+        add('bumblezoneVisualDevelopment', fg.deobf('curse.maven:the-bumblezone-362479:9914082'))
         visualHarnessRuntimeOnly files(layout.buildDirectory.file('visual/dependencies/bumblezone-mapped.jar')).builtBy(remapVisualBumblezone)
     }
 }
